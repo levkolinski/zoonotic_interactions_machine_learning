@@ -47,3 +47,9 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# any spreadsheets files
+*.csv
+*xlsx
+
+
