@@ -6,7 +6,7 @@ Li H, Mendelsohn E, Zong C, Zhang W, Hagan E, Wang N, Li S, Yan H, Huang H, Zhu 
 
 ---
 
-## Justificaiton
+## Justification
 
 In resource-limited and remote contexts, people commonly interact with domesticated, peri-domesticated, and wild animals in ways that may increase risk for zoonotic disease transmission. We use a machine learning LASSO regression to identify a suite of zoonotic predictors of ILI and SARI symptoms.
 
